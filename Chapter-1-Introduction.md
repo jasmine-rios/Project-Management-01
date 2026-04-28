@@ -98,4 +98,26 @@ Figure below illustrates a sample portfolio indicating the relationship among th
 Organizational and portfolio planning impact these components through prioritization based on risks, funding, and other considerations.
 The portfolio view allows organizations to see how the strategic goals are reflected in the portfolio.
 This portfolio view also enables the implementation and coordination of appropriate portfolio, program, and project goverance.
-Coordination goverannce allows for the authorized allocation of human, financial
+Coordination goverannce allows for the authorized allocation of human, financial, and physical resources based on expected performance and benefits.
+
+- Portfolios: A collection of programs, projects, and operations managed as a group to maximize overall value delivery and achieve strategic objectives, meet mandatory obligations, or generate income streams
+Scope is for organizational scope aligned with strategic objectives.
+Change is adaptable to continuous monitoring and adjustment to align with strategic priorities and changes in the environment.
+Planning is strategic, priority definition, and resource allocation between programs and projects.
+Monitors strateigc changes and resource allocation.
+Success is measured by startegic value delivery, overall change management success, and alignment with organizational vision and mission
+
+- Programs: A group of related projects and program activities managed in a coordinated manner to obtain benefits not available from managing them individually.
+Scope includes the integration the scope of its component projects and subprograms.
+Change is adpatable to optimize value delivery at the program level.
+Planning is High-level planning that tracks interdependies and aligns with program objectives.
+Monitors progress of component projects and benefits realization.
+Success is measured by the program's ability to collectively deliver benefits and value and achieve strategic objectives
+
+- Projects: A temporary intitive in a unique context undertaken to create value.
+Scope is defined, objectives, progressively elaborated.
+Change is adpatable to enable and maximize value delivery
+Planning is Predictive, adaptive, or hybrid, depending on project requirements and organizational context.
+Success is measured by delivered value that was worth the effort and expense, including quality, timeliness, budget compliance, sustainability, and stakeholder satisfaction.
+
+
